@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a0718">
+  <title>A little birthday wish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="A little birthday wish home"><span class="brand-mark">✳</span> a little birthday wish</a>
+      <span class="top-note">made with love <span aria-hidden="true">♡</span></span>
+      <button class="back-button" id="back-button" type="button" hidden><span aria-hidden="true">←</span> Back to the cake</button>
+    </header>
+
+    <main id="top">
+      <section class="celebration" id="celebration" aria-labelledby="main-title">
+        <div class="scene" aria-hidden="true">
+          <picture class="scene-lit"><source media="(max-width: 650px)" srcset="assets/images/velvet-cake-mobile-lit.webp"><img src="assets/images/velvet-cake-lit.webp" alt=""></picture>
+          <picture class="scene-wished"><source media="(max-width: 650px)" srcset="assets/images/velvet-cake-mobile-wished.webp"><img src="assets/images/velvet-cake-wished.webp" alt=""></picture>
+          <div class="flame-flicker"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="scene-dust"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow" id="eyebrow">Someone Special Is Celebrating Today!</p>
+          <h1 id="main-title">Happy Birthday</h1>
+          <p class="lead" id="lead">Make a wish and blow out the candles.</p>
+        </div>
+
+        <div class="cake-stage" id="cake-stage">
+          <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+          <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+          <span class="sparkle sparkle-three" aria-hidden="true">·</span>
+          <div class="cake-wrap" aria-label="A pink birthday cake with a lit candle">
+            <div class="candle" id="candle">
+              <span class="flame" id="flame" aria-hidden="true"><span class="flame-core"></span></span>
+              <span class="wick"></span>
+              <span class="candle-body"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <div class="cake-upper"><div class="upper-icing"><i></i><i></i><i></i></div><div class="upper-body"></div></div>
+            <div class="icing"><span class="drip drip-a"></span><span class="drip drip-b"></span><span class="drip drip-c"></span><span class="drip drip-d"></span></div>
+            <div class="cake-top"></div>
+            <div class="cake-body"><span class="cake-stripe"></span><span class="cake-stripe"></span><span class="cake-stripe"></span></div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="instruction-card" aria-live="polite">
+            <span class="instruction-icon" id="instruction-icon" aria-hidden="true">✧</span>
+            <span id="instruction">Take a deep breath and blow!</span>
+          </div>
+        </div>
+
+        <div class="action-row" id="candle-actions">
+          <button class="button button-primary" id="mic-button" type="button"><span aria-hidden="true">✧</span> Blow out the candle</button>
+          <button class="button button-quiet" id="try-button" type="button">Open Your Wish</button>
+        </div>
+        <p class="hint" id="hint">Tap the button if your microphone isn’t available.</p>
+      </section>
+
+      <section class="birthday-card" id="birthday-card" aria-labelledby="birthday-title" hidden>
+        <div class="card-topline"><span class="mini-star">&#10022;</span><span>A LITTLE CELEBRATION FOR YOU</span><span class="mini-star">&#10022;</span></div>
+        <h2 id="birthday-title" lang="mr">वाढदिवसाच्या हार्दिक शुभेच्छा, माझी बायको! <span class="birthday-heart">&#9829;</span></h2>
+        <p class="birthday-message" id="birthday-message" lang="mr">स्वामींच्या कृपेने तुला या जगात सर्व काही मिळो.</p>
+
+        <div class="celebration-layout">
+          <section class="memory-section" aria-labelledby="memory-title">
+            <div class="memory-heading">
+              <div><h3 id="memory-title" lang="mr">माझी निशिगंधा</h3></div>
+            </div>
+            <div class="carousel" id="carousel" aria-label="Continuously flowing birthday photo memories">
+              <div class="carousel-viewport" id="carousel-viewport" tabindex="0" role="region" aria-label="A horizontal stream of birthday photos. Drag or swipe to move it.">
+                <div class="photo-track" id="photos-ring"></div>
+              </div>
+              <figure class="master-photo" id="master-photo">
+                <img id="master-image" alt="Main birthday portrait" hidden>
+                <div class="master-placeholder" id="master-placeholder"><span>&#9825;</span><strong>Your person, right here</strong><small>Add their photo first</small></div>
+                <figcaption id="master-caption">The birthday star</figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+        <div class="card-footer">
+          <span>Here’s to another year of you <span class="heart">&#9829;</span></span>
+          <button class="music-button" id="music-button" type="button" aria-pressed="false"><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="music-label">Pause birthday music</span></button>
+        </div>
+      </section>
+
+      <footer class="page-footer">A small moment, just for you <span aria-hidden="true">✧</span></footer>
+    </main>
+  </div>
+  <div class="heart-field" aria-hidden="true"><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span></div>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <audio id="birthday-audio" loop preload="none"></audio>
+</body>
+</html>
